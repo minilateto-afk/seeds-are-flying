@@ -1,0 +1,125 @@
+{
+  "experiments": {
+    "wing_length": {
+      "n": 15,
+      "levels": [
+        6.0,
+        7.5,
+        9.0
+      ],
+      "counts": [
+        5,
+        5,
+        5
+      ],
+      "means": [
+        1.552,
+        1.98,
+        2.372
+      ],
+      "raw_coefficients": [
+        -0.08199999999999924,
+        0.27333333333333326
+      ],
+      "weighted_coefficients": [
+        -0.0820000000000012,
+        0.2733333333333335
+      ],
+      "unweighted_coefficients": [
+        -0.08200000000000024,
+        0.2733333333333333
+      ],
+      "W": 0.22976000000000008,
+      "B": 1.6820799999999994,
+      "E": 0.001080000000000002,
+      "SSE": 0.23084000000000024,
+      "SST": 1.91184,
+      "R2_raw": 0.8792576784668171,
+      "R2_weighted_means": 0.999357937791306,
+      "within_fraction_total": 0.12017742070466152,
+      "within_fraction_residual": 0.9953214347600062,
+      "mean_deviation_fraction_residual": 0.004678565239993072
+    },
+    "weight": {
+      "n": 15,
+      "levels": [
+        1.95,
+        3.15,
+        4.35
+      ],
+      "counts": [
+        5,
+        5,
+        5
+      ],
+      "means": [
+        2.358,
+        1.8559999999999999,
+        1.668
+      ],
+      "raw_coefficients": [
+        2.8662916666666662,
+        -0.2875000000000002
+      ],
+      "weighted_coefficients": [
+        2.8662916666666685,
+        -0.28750000000000053
+      ],
+      "unweighted_coefficients": [
+        2.866291666666667,
+        -0.2875000000000003
+      ],
+      "W": 0.21587999999999993,
+      "B": 1.272413333333334,
+      "E": 0.08216333333333349,
+      "SSE": 0.2980433333333332,
+      "SST": 1.4882933333333332,
+      "R2_raw": 0.7997415384064074,
+      "R2_weighted_means": 0.935427167272689,
+      "within_fraction_total": 0.14505205067101465,
+      "within_fraction_residual": 0.7243242034156108,
+      "mean_deviation_fraction_residual": 0.27567579658438995
+    }
+  },
+  "synthetic_counterexample": {
+    "n": 14,
+    "levels": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "counts": [
+      2,
+      2,
+      10
+    ],
+    "means": [
+      2.0,
+      5.0,
+      6.0
+    ],
+    "raw_coefficients": [
+      0.5384615384615384,
+      1.8461538461538467
+    ],
+    "weighted_coefficients": [
+      0.5384615384615373,
+      1.8461538461538463
+    ],
+    "unweighted_coefficients": [
+      0.3333333333333313,
+      2.0000000000000013
+    ],
+    "W": 0.0,
+    "B": 26.857142857142854,
+    "E": 1.5384615384615379,
+    "SSE": 1.5384615384615388,
+    "SST": 26.85714285714286,
+    "R2_raw": 0.9427168576104746,
+    "R2_weighted_means": 0.9427168576104746,
+    "within_fraction_total": 0.0,
+    "within_fraction_residual": 0.0,
+    "mean_deviation_fraction_residual": 0.9999999999999994
+  },
+  "note": "No inferential tests; model identity and release order were not recorded."
+}
